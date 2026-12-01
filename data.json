@@ -1,140 +1,140 @@
 {
-    "last_updated": "27-11-2026 (End of Day)",
-    "total_breakouts": 301,
+    "last_updated": "30-11-2026 (End of Day)",
+    "total_breakouts": 515,
     "top_sectors": [
         {
-            "Sector": "Textiles",
-            "Sector_Del_Ratio": 1.6316387651177593
+            "Sector": "Consumer Services",
+            "Sector_Del_Ratio": 5.54024596293325
         },
         {
-            "Sector": "Services",
-            "Sector_Del_Ratio": 1.5329197637302228
+            "Sector": "Chemicals",
+            "Sector_Del_Ratio": 4.8332979183694365
         },
         {
-            "Sector": "Construction",
-            "Sector_Del_Ratio": 1.264016682044721
+            "Sector": "Construction Materials",
+            "Sector_Del_Ratio": 4.70989190878034
         }
     ],
     "stocks": [
         {
-            "SYMBOL": "INNOVANA",
+            "SYMBOL": "ELDEHSG",
             "Sector": "Others",
-            "Vol_Ratio": 126.17857142857143,
-            "Del_Ratio": 133.75
+            "Vol_Ratio": 180.84615384615384,
+            "Del_Ratio": 286.125
         },
         {
-            "SYMBOL": "MAKEINDIA",
+            "SYMBOL": "ABSL10BANK",
             "Sector": "Others",
-            "Vol_Ratio": 36.055239432456396,
-            "Del_Ratio": 80.87267107409633
+            "Vol_Ratio": 168.4993564993565,
+            "Del_Ratio": 176.00564174894217
         },
         {
-            "SYMBOL": "WAAREERTL",
+            "SYMBOL": "HDFCSENSEX",
             "Sector": "Others",
-            "Vol_Ratio": 286.6707296427967,
-            "Del_Ratio": 38.5076391577568
+            "Vol_Ratio": 36.74775226026196,
+            "Del_Ratio": 77.74025880402263
         },
         {
-            "SYMBOL": "BEML",
-            "Sector": "Capital Goods",
-            "Vol_Ratio": 62.45077142519013,
-            "Del_Ratio": 22.05698393493312
-        },
-        {
-            "SYMBOL": "JAGRAN",
+            "SYMBOL": "PARNAXLAB",
             "Sector": "Others",
-            "Vol_Ratio": 194.9391793289534,
-            "Del_Ratio": 19.705032049770175
+            "Vol_Ratio": 69.23529411764706,
+            "Del_Ratio": 65.26666666666667
         },
         {
-            "SYMBOL": "SOLARWORLD",
+            "SYMBOL": "RVHL",
             "Sector": "Others",
-            "Vol_Ratio": 155.4614155372756,
-            "Del_Ratio": 16.042072452725634
+            "Vol_Ratio": 40.096695226438186,
+            "Del_Ratio": 45.49514563106796
         },
         {
-            "SYMBOL": "AUSTENG",
+            "SYMBOL": "LICI",
+            "Sector": "Financial Services",
+            "Vol_Ratio": 23.543443435569827,
+            "Del_Ratio": 31.250106215489478
+        },
+        {
+            "SYMBOL": "PILANIINVS",
             "Sector": "Others",
-            "Vol_Ratio": 19.84245810055866,
-            "Del_Ratio": 13.525675675675675
+            "Vol_Ratio": 89.67703703703704,
+            "Del_Ratio": 30.410204081632653
         },
         {
-            "SYMBOL": "INDIQUBE",
+            "SYMBOL": "ABSLMSCIN",
             "Sector": "Others",
-            "Vol_Ratio": 10.701279527559056,
-            "Del_Ratio": 13.232466603053435
+            "Vol_Ratio": 16.874109263657957,
+            "Del_Ratio": 29.6
         },
         {
-            "SYMBOL": "CEINSYS",
+            "SYMBOL": "NAHARSPING",
             "Sector": "Others",
-            "Vol_Ratio": 124.97694543532832,
-            "Del_Ratio": 13.043975737524125
+            "Vol_Ratio": 53.0703125,
+            "Del_Ratio": 28.540289992869027
         },
         {
-            "SYMBOL": "STARCEMENT",
+            "SYMBOL": "CLEANMAX",
+            "Sector": "Power",
+            "Vol_Ratio": 23.227258796126026,
+            "Del_Ratio": 22.848739041021755
+        },
+        {
+            "SYMBOL": "MOMSBELIEF",
             "Sector": "Others",
-            "Vol_Ratio": 14.930173752844706,
-            "Del_Ratio": 12.419862913810704
+            "Vol_Ratio": 15.39149788944492,
+            "Del_Ratio": 21.67634575786864
         },
         {
-            "SYMBOL": "SAATVIKGL",
+            "SYMBOL": "JINDRILL",
             "Sector": "Others",
-            "Vol_Ratio": 8.798842967103006,
-            "Del_Ratio": 11.012896825396826
+            "Vol_Ratio": 184.19051531869937,
+            "Del_Ratio": 21.026454747069383
         },
         {
-            "SYMBOL": "GALAXYSURF",
+            "SYMBOL": "IVZBANKNF",
             "Sector": "Others",
-            "Vol_Ratio": 6.191756677362498,
-            "Del_Ratio": 9.907708261320428
+            "Vol_Ratio": 16.64271749755621,
+            "Del_Ratio": 19.624636839047067
         },
         {
-            "SYMBOL": "INDIAMART",
+            "SYMBOL": "LENSKART",
             "Sector": "Consumer Services",
-            "Vol_Ratio": 4.867053440104592,
-            "Del_Ratio": 9.321579689703809
+            "Vol_Ratio": 19.46602091404841,
+            "Del_Ratio": 18.73838641064259
         },
         {
-            "SYMBOL": "RADIOCITY",
+            "SYMBOL": "BVCL",
             "Sector": "Others",
-            "Vol_Ratio": 8.753682105964678,
-            "Del_Ratio": 9.304622515715284
+            "Vol_Ratio": 26.54054588607595,
+            "Del_Ratio": 17.78056172964235
         },
         {
-            "SYMBOL": "ELIN",
+            "SYMBOL": "VGCL",
             "Sector": "Others",
-            "Vol_Ratio": 16.1587106918239,
-            "Del_Ratio": 8.958529368967357
+            "Vol_Ratio": 17.450617283950617,
+            "Del_Ratio": 17.061728395061728
         },
         {
-            "SYMBOL": "GEOJITFSL",
+            "SYMBOL": "VADILALIND",
             "Sector": "Others",
-            "Vol_Ratio": 249.6697043862716,
-            "Del_Ratio": 8.235148152296597
+            "Vol_Ratio": 17.416069600818833,
+            "Del_Ratio": 15.810975609756097
         },
         {
-            "SYMBOL": "AEROPLANE",
+            "SYMBOL": "SMCGLOBAL",
             "Sector": "Others",
-            "Vol_Ratio": 5.462737206032225,
-            "Del_Ratio": 8.023777777777777
+            "Vol_Ratio": 20.045453381830594,
+            "Del_Ratio": 14.552758604248062
         },
         {
-            "SYMBOL": "RPPL",
-            "Sector": "Others",
-            "Vol_Ratio": 8.411497908935619,
-            "Del_Ratio": 8.016738556621387
+            "SYMBOL": "MEESHO",
+            "Sector": "Consumer Services",
+            "Vol_Ratio": 15.700266117298264,
+            "Del_Ratio": 14.405435718351557
         },
         {
-            "SYMBOL": "IGCL",
+            "SYMBOL": "SILINV",
             "Sector": "Others",
-            "Vol_Ratio": 10.650360185159824,
-            "Del_Ratio": 7.782760814249364
-        },
-        {
-            "SYMBOL": "GAJA",
-            "Sector": "Others",
-            "Vol_Ratio": 121.1353596281086,
-            "Del_Ratio": 7.758858441227744
+            "Vol_Ratio": 34.8314981648315,
+            "Del_Ratio": 14.292691375129893
         }
     ]
 }
