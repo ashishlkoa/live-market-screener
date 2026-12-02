@@ -1,140 +1,140 @@
 {
-    "last_updated": "30-11-2026 (End of Day)",
-    "total_breakouts": 515,
+    "last_updated": "01-12-2026 (End of Day)",
+    "total_breakouts": 279,
     "top_sectors": [
         {
-            "Sector": "Consumer Services",
-            "Sector_Del_Ratio": 5.54024596293325
+            "Sector": "Media Entertainment & Publication",
+            "Sector_Del_Ratio": 0.9767505767647818
         },
         {
-            "Sector": "Chemicals",
-            "Sector_Del_Ratio": 4.8332979183694365
+            "Sector": "Construction",
+            "Sector_Del_Ratio": 0.9692747815462363
         },
         {
-            "Sector": "Construction Materials",
-            "Sector_Del_Ratio": 4.70989190878034
+            "Sector": "Automobile and Auto Components",
+            "Sector_Del_Ratio": 0.9254688049044162
         }
     ],
     "stocks": [
         {
-            "SYMBOL": "ELDEHSG",
+            "SYMBOL": "MONEXT50",
             "Sector": "Others",
-            "Vol_Ratio": 180.84615384615384,
-            "Del_Ratio": 286.125
+            "Vol_Ratio": 532.8908839779006,
+            "Del_Ratio": 546.0835355987055
         },
         {
-            "SYMBOL": "ABSL10BANK",
+            "SYMBOL": "MOLOWVOL",
             "Sector": "Others",
-            "Vol_Ratio": 168.4993564993565,
-            "Del_Ratio": 176.00564174894217
+            "Vol_Ratio": 116.35633364016144,
+            "Del_Ratio": 226.27666321957946
         },
         {
-            "SYMBOL": "HDFCSENSEX",
+            "SYMBOL": "MOQUALITY",
             "Sector": "Others",
-            "Vol_Ratio": 36.74775226026196,
-            "Del_Ratio": 77.74025880402263
+            "Vol_Ratio": 104.02036595067621,
+            "Del_Ratio": 148.23772727272728
         },
         {
-            "SYMBOL": "PARNAXLAB",
+            "SYMBOL": "MOM50",
             "Sector": "Others",
-            "Vol_Ratio": 69.23529411764706,
-            "Del_Ratio": 65.26666666666667
+            "Vol_Ratio": 59.49229357798165,
+            "Del_Ratio": 73.99702585220773
         },
         {
-            "SYMBOL": "RVHL",
+            "SYMBOL": "MOVALUE",
             "Sector": "Others",
-            "Vol_Ratio": 40.096695226438186,
-            "Del_Ratio": 45.49514563106796
+            "Vol_Ratio": 40.78712762276259,
+            "Del_Ratio": 53.5816700610998
         },
         {
-            "SYMBOL": "LICI",
-            "Sector": "Financial Services",
-            "Vol_Ratio": 23.543443435569827,
-            "Del_Ratio": 31.250106215489478
-        },
-        {
-            "SYMBOL": "PILANIINVS",
+            "SYMBOL": "NIFTYADD",
             "Sector": "Others",
-            "Vol_Ratio": 89.67703703703704,
-            "Del_Ratio": 30.410204081632653
+            "Vol_Ratio": 57.02597538076361,
+            "Del_Ratio": 51.37112528936819
         },
         {
-            "SYMBOL": "ABSLMSCIN",
+            "SYMBOL": "BALAJEE",
             "Sector": "Others",
-            "Vol_Ratio": 16.874109263657957,
-            "Del_Ratio": 29.6
+            "Vol_Ratio": 38.92319123973407,
+            "Del_Ratio": 43.57612830266269
         },
         {
-            "SYMBOL": "NAHARSPING",
+            "SYMBOL": "TOP10ADD",
             "Sector": "Others",
-            "Vol_Ratio": 53.0703125,
-            "Del_Ratio": 28.540289992869027
+            "Vol_Ratio": 34.109362296864006,
+            "Del_Ratio": 39.756377853250136
         },
         {
-            "SYMBOL": "CLEANMAX",
-            "Sector": "Power",
-            "Vol_Ratio": 23.227258796126026,
-            "Del_Ratio": 22.848739041021755
-        },
-        {
-            "SYMBOL": "MOMSBELIEF",
+            "SYMBOL": "MOMENTUM30",
             "Sector": "Others",
-            "Vol_Ratio": 15.39149788944492,
-            "Del_Ratio": 21.67634575786864
+            "Vol_Ratio": 27.824320481046602,
+            "Del_Ratio": 32.90531420286957
         },
         {
-            "SYMBOL": "JINDRILL",
+            "SYMBOL": "SBIPVTBNK",
             "Sector": "Others",
-            "Vol_Ratio": 184.19051531869937,
-            "Del_Ratio": 21.026454747069383
+            "Vol_Ratio": 19.49203219977,
+            "Del_Ratio": 25.555351038653694
         },
         {
-            "SYMBOL": "IVZBANKNF",
+            "SYMBOL": "PBMPOLY",
             "Sector": "Others",
-            "Vol_Ratio": 16.64271749755621,
-            "Del_Ratio": 19.624636839047067
+            "Vol_Ratio": 20.090342679127726,
+            "Del_Ratio": 22.35496183206107
         },
         {
-            "SYMBOL": "LENSKART",
-            "Sector": "Consumer Services",
-            "Vol_Ratio": 19.46602091404841,
-            "Del_Ratio": 18.73838641064259
-        },
-        {
-            "SYMBOL": "BVCL",
+            "SYMBOL": "ELGIRUBCO",
             "Sector": "Others",
-            "Vol_Ratio": 26.54054588607595,
-            "Del_Ratio": 17.78056172964235
+            "Vol_Ratio": 56.42596020360944,
+            "Del_Ratio": 20.91117068811439
         },
         {
-            "SYMBOL": "VGCL",
+            "SYMBOL": "PVTBANKADD",
             "Sector": "Others",
-            "Vol_Ratio": 17.450617283950617,
-            "Del_Ratio": 17.061728395061728
+            "Vol_Ratio": 15.091321028305591,
+            "Del_Ratio": 20.825003311404476
         },
         {
-            "SYMBOL": "VADILALIND",
+            "SYMBOL": "BANKNIFTY1",
             "Sector": "Others",
-            "Vol_Ratio": 17.416069600818833,
-            "Del_Ratio": 15.810975609756097
+            "Vol_Ratio": 9.013631216984832,
+            "Del_Ratio": 15.191217113137336
         },
         {
-            "SYMBOL": "SMCGLOBAL",
+            "SYMBOL": "MLKFOOD",
             "Sector": "Others",
-            "Vol_Ratio": 20.045453381830594,
-            "Del_Ratio": 14.552758604248062
+            "Vol_Ratio": 49.97045590881824,
+            "Del_Ratio": 12.742071881606766
         },
         {
-            "SYMBOL": "MEESHO",
-            "Sector": "Consumer Services",
-            "Vol_Ratio": 15.700266117298264,
-            "Del_Ratio": 14.405435718351557
-        },
-        {
-            "SYMBOL": "SILINV",
+            "SYMBOL": "UPHOT",
             "Sector": "Others",
-            "Vol_Ratio": 34.8314981648315,
-            "Del_Ratio": 14.292691375129893
+            "Vol_Ratio": 12.0,
+            "Del_Ratio": 12.0
+        },
+        {
+            "SYMBOL": "GUJALKALI",
+            "Sector": "Others",
+            "Vol_Ratio": 112.85093620120828,
+            "Del_Ratio": 10.969740530439157
+        },
+        {
+            "SYMBOL": "RHL",
+            "Sector": "Others",
+            "Vol_Ratio": 10.83125,
+            "Del_Ratio": 10.945263157894736
+        },
+        {
+            "SYMBOL": "BANKBETA",
+            "Sector": "Others",
+            "Vol_Ratio": 8.423113075993431,
+            "Del_Ratio": 10.285397871535844
+        },
+        {
+            "SYMBOL": "ENERGY",
+            "Sector": "Others",
+            "Vol_Ratio": 6.686252993595461,
+            "Del_Ratio": 9.653262515656845
         }
     ]
 }
