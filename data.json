@@ -1,140 +1,140 @@
 {
-    "last_updated": "03-12-2026 (End of Day)",
-    "total_breakouts": 231,
+    "last_updated": "04-12-2026 (End of Day)",
+    "total_breakouts": 166,
     "top_sectors": [
         {
-            "Sector": "Consumer Durables",
-            "Sector_Del_Ratio": 2.1873559511767073
+            "Sector": "Automobile and Auto Components",
+            "Sector_Del_Ratio": 2.463384174198779
         },
         {
-            "Sector": "Consumer Services",
-            "Sector_Del_Ratio": 1.5506728446831015
+            "Sector": "Information Technology",
+            "Sector_Del_Ratio": 1.3649509447221069
         },
         {
-            "Sector": "Diversified",
-            "Sector_Del_Ratio": 1.2562950099596506
+            "Sector": "Financial Services",
+            "Sector_Del_Ratio": 1.303541938771104
         }
     ],
     "stocks": [
         {
-            "SYMBOL": "SBIDEFETF",
+            "SYMBOL": "SHRIKRISH",
             "Sector": "Others",
-            "Vol_Ratio": 923.7033771219483,
-            "Del_Ratio": 1311.8908144101076
+            "Vol_Ratio": 854.0,
+            "Del_Ratio": 660.0
         },
         {
-            "SYMBOL": "KHANDSE",
+            "SYMBOL": "SHERVANI",
             "Sector": "Others",
-            "Vol_Ratio": 75.11538461538461,
-            "Del_Ratio": 99.61538461538461
+            "Vol_Ratio": 101.7,
+            "Del_Ratio": 96.8
         },
         {
-            "SYMBOL": "WEIZMANIND",
+            "SYMBOL": "IVALUE",
             "Sector": "Others",
-            "Vol_Ratio": 78.0,
-            "Del_Ratio": 70.29411764705883
+            "Vol_Ratio": 460.6261130899377,
+            "Del_Ratio": 92.94074719529463
         },
         {
-            "SYMBOL": "SOLEX",
+            "SYMBOL": "BEEKAY",
             "Sector": "Others",
-            "Vol_Ratio": 101.95633905736207,
-            "Del_Ratio": 27.610115911485774
+            "Vol_Ratio": 66.9801488833747,
+            "Del_Ratio": 69.03598971722366
         },
         {
-            "SYMBOL": "KECL",
+            "SYMBOL": "SBIQUALITY",
             "Sector": "Others",
-            "Vol_Ratio": 223.73193473193473,
-            "Del_Ratio": 26.843069325175986
+            "Vol_Ratio": 58.13897280966767,
+            "Del_Ratio": 66.72916666666667
         },
         {
-            "SYMBOL": "HYBRIDFIN",
+            "SYMBOL": "ITBETA",
             "Sector": "Others",
-            "Vol_Ratio": 18.011363636363637,
-            "Del_Ratio": 15.971917507678807
+            "Vol_Ratio": 32.76252319109462,
+            "Del_Ratio": 50.10125142207053
         },
         {
-            "SYMBOL": "ELIQUID",
+            "SYMBOL": "INDOCO",
             "Sector": "Others",
-            "Vol_Ratio": 15.5915146249638,
-            "Del_Ratio": 15.828634686346863
+            "Vol_Ratio": 121.9630243456395,
+            "Del_Ratio": 43.34988172931688
         },
         {
-            "SYMBOL": "DISAQ",
+            "SYMBOL": "SAKSOFT",
             "Sector": "Others",
-            "Vol_Ratio": 15.696969696969697,
-            "Del_Ratio": 15.625
+            "Vol_Ratio": 115.2366900607634,
+            "Del_Ratio": 19.549779328107224
         },
         {
-            "SYMBOL": "TRU",
+            "SYMBOL": "KSHINTL",
             "Sector": "Others",
-            "Vol_Ratio": 12.795779565026248,
-            "Del_Ratio": 15.062972485513642
+            "Vol_Ratio": 126.60725795152025,
+            "Del_Ratio": 18.186402297580912
         },
         {
-            "SYMBOL": "GROWWHOSPI",
+            "SYMBOL": "SIMPLEXINF",
             "Sector": "Others",
-            "Vol_Ratio": 9.863642367457892,
-            "Del_Ratio": 14.21773363082468
+            "Vol_Ratio": 11.782673049064686,
+            "Del_Ratio": 17.079182630906768
         },
         {
-            "SYMBOL": "MOMENTUM30",
+            "SYMBOL": "MAGNUM",
             "Sector": "Others",
-            "Vol_Ratio": 11.833845663773195,
-            "Del_Ratio": 11.95109690792883
+            "Vol_Ratio": 11.94624101713654,
+            "Del_Ratio": 16.04146640278956
         },
         {
-            "SYMBOL": "BANSWRAS",
+            "SYMBOL": "ORCHASP",
             "Sector": "Others",
-            "Vol_Ratio": 9.232787573467673,
-            "Del_Ratio": 11.895592372616443
+            "Vol_Ratio": 16.22669927909372,
+            "Del_Ratio": 15.411985688729875
         },
         {
-            "SYMBOL": "SILVERAXIS",
+            "SYMBOL": "INDIGOPNTS",
             "Sector": "Others",
-            "Vol_Ratio": 3.5980634068787904,
-            "Del_Ratio": 11.643658082118852
+            "Vol_Ratio": 122.96758963889243,
+            "Del_Ratio": 15.280899522631852
         },
         {
-            "SYMBOL": "SHAKTIPUMP",
+            "SYMBOL": "ASTRAZEN",
             "Sector": "Others",
-            "Vol_Ratio": 93.10100461129653,
-            "Del_Ratio": 9.568779789078665
+            "Vol_Ratio": 10.232323232323232,
+            "Del_Ratio": 15.132036136205699
         },
         {
-            "SYMBOL": "PRANAV",
+            "SYMBOL": "COFFEEDAY",
             "Sector": "Others",
-            "Vol_Ratio": 24.854516659938515,
-            "Del_Ratio": 8.911995614261924
+            "Vol_Ratio": 185.79880255015772,
+            "Del_Ratio": 14.229709747877715
         },
         {
-            "SYMBOL": "KIMS",
-            "Sector": "Healthcare",
-            "Vol_Ratio": 6.948176859029572,
-            "Del_Ratio": 8.212674596515473
-        },
-        {
-            "SYMBOL": "VISHAL",
+            "SYMBOL": "REFEX",
             "Sector": "Others",
-            "Vol_Ratio": 7.455463882808553,
-            "Del_Ratio": 7.650104384133612
+            "Vol_Ratio": 84.87013388634213,
+            "Del_Ratio": 14.047086856264412
         },
         {
-            "SYMBOL": "SHIPROCKET",
+            "SYMBOL": "AEROPLANE",
             "Sector": "Others",
-            "Vol_Ratio": 23.793305737085156,
-            "Del_Ratio": 7.3274764762113165
+            "Vol_Ratio": 11.545712832437145,
+            "Del_Ratio": 12.372687757909215
         },
         {
-            "SYMBOL": "THERMAX",
-            "Sector": "Capital Goods",
-            "Vol_Ratio": 24.188038911073807,
-            "Del_Ratio": 7.161891397712293
-        },
-        {
-            "SYMBOL": "SECMARK",
+            "SYMBOL": "HDFCPSUBK",
             "Sector": "Others",
-            "Vol_Ratio": 10.371428571428572,
-            "Del_Ratio": 7.038461538461538
+            "Vol_Ratio": 8.906634865568083,
+            "Del_Ratio": 12.342805429864253
+        },
+        {
+            "SYMBOL": "QUICKHEAL",
+            "Sector": "Others",
+            "Vol_Ratio": 77.07531300160514,
+            "Del_Ratio": 11.809558059617997
+        },
+        {
+            "SYMBOL": "KAUSHALYA",
+            "Sector": "Others",
+            "Vol_Ratio": 5.956521739130435,
+            "Del_Ratio": 11.416666666666666
         }
     ]
 }
