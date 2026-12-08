@@ -1,140 +1,140 @@
 {
-    "last_updated": "07-12-2026 (End of Day)",
-    "total_breakouts": 351,
+    "last_updated": "08-12-2026 (End of Day)",
+    "total_breakouts": 357,
     "top_sectors": [
         {
-            "Sector": "Information Technology",
-            "Sector_Del_Ratio": 2.0997627620122086
+            "Sector": "Power",
+            "Sector_Del_Ratio": 21.142241827725407
         },
         {
-            "Sector": "Services",
-            "Sector_Del_Ratio": 1.8906085374118449
+            "Sector": "Consumer Durables",
+            "Sector_Del_Ratio": 2.2387035934768096
         },
         {
-            "Sector": "Healthcare",
-            "Sector_Del_Ratio": 1.4709958408964374
+            "Sector": "Diversified",
+            "Sector_Del_Ratio": 1.9266210699326654
         }
     ],
     "stocks": [
         {
-            "SYMBOL": "HSBCGOLD",
+            "SYMBOL": "INSURADD",
             "Sector": "Others",
-            "Vol_Ratio": 79.49092088197146,
-            "Del_Ratio": 124.2
+            "Vol_Ratio": 7814.049404242953,
+            "Del_Ratio": 8159.351231838282
         },
         {
-            "SYMBOL": "MONIFTY100",
+            "SYMBOL": "SBIVALETF",
             "Sector": "Others",
-            "Vol_Ratio": 94.1024237685692,
-            "Del_Ratio": 106.00560747663552
+            "Vol_Ratio": 296.68990384615387,
+            "Del_Ratio": 312.1457800511509
         },
         {
-            "SYMBOL": "UNIONGOLD",
+            "SYMBOL": "AHLADA",
             "Sector": "Others",
-            "Vol_Ratio": 44.44503735325507,
-            "Del_Ratio": 78.50097238428627
+            "Vol_Ratio": 148.16216216216216,
+            "Del_Ratio": 76.48828125
         },
         {
-            "SYMBOL": "HGINFRA",
+            "SYMBOL": "MOPSUBANK",
             "Sector": "Others",
-            "Vol_Ratio": 476.1036398752043,
-            "Del_Ratio": 76.67804778713005
+            "Vol_Ratio": 54.774193548387096,
+            "Del_Ratio": 69.65
         },
         {
-            "SYMBOL": "LIQUIDBETA",
+            "SYMBOL": "MIDBANKADD",
             "Sector": "Others",
-            "Vol_Ratio": 50.1,
-            "Del_Ratio": 55.666666666666664
+            "Vol_Ratio": 58.12558423084739,
+            "Del_Ratio": 52.625699574658604
         },
         {
-            "SYMBOL": "VADILENT",
+            "SYMBOL": "MANCREDIT",
             "Sector": "Others",
-            "Vol_Ratio": 52.25,
-            "Del_Ratio": 51.5
+            "Vol_Ratio": 30.656145023753204,
+            "Del_Ratio": 28.60819845179451
         },
         {
-            "SYMBOL": "ALFREDHE",
+            "SYMBOL": "UNITEDPOLY",
             "Sector": "Others",
-            "Vol_Ratio": 36.0,
-            "Del_Ratio": 35.0
+            "Vol_Ratio": 34.457960059723774,
+            "Del_Ratio": 18.13265586377369
         },
         {
-            "SYMBOL": "SULA",
+            "SYMBOL": "UPHOT",
             "Sector": "Others",
-            "Vol_Ratio": 207.33113933717868,
-            "Del_Ratio": 32.3157873835951
+            "Vol_Ratio": 15.666666666666666,
+            "Del_Ratio": 15.666666666666666
         },
         {
-            "SYMBOL": "BBNPNBETF",
+            "SYMBOL": "AURIONPRO",
             "Sector": "Others",
-            "Vol_Ratio": 24.28095238095238,
-            "Del_Ratio": 27.025641025641026
+            "Vol_Ratio": 90.09842528726833,
+            "Del_Ratio": 14.996995635168075
         },
         {
-            "SYMBOL": "HAZOOR",
+            "SYMBOL": "JNPR",
             "Sector": "Others",
-            "Vol_Ratio": 17.569238151821214,
-            "Del_Ratio": 26.68213197969543
+            "Vol_Ratio": 13.202393127428921,
+            "Del_Ratio": 14.87983320697498
         },
         {
-            "SYMBOL": "EQUAL50",
+            "SYMBOL": "MOALPHA50",
             "Sector": "Others",
-            "Vol_Ratio": 7.323974082073434,
-            "Del_Ratio": 24.81578947368421
+            "Vol_Ratio": 9.940406747595775,
+            "Del_Ratio": 14.498118532455315
         },
         {
-            "SYMBOL": "BSLGOLDETF",
+            "SYMBOL": "INDOBORAX",
             "Sector": "Others",
-            "Vol_Ratio": 15.961187878147376,
-            "Del_Ratio": 24.169158934630513
+            "Vol_Ratio": 251.06930782829428,
+            "Del_Ratio": 13.411174666335075
         },
         {
-            "SYMBOL": "CGVAK",
+            "SYMBOL": "ACI",
             "Sector": "Others",
-            "Vol_Ratio": 21.551724137931036,
-            "Del_Ratio": 22.846153846153847
+            "Vol_Ratio": 49.318888145447836,
+            "Del_Ratio": 12.61463213715698
         },
         {
-            "SYMBOL": "SUDARSHAN",
+            "SYMBOL": "JUNIPER",
             "Sector": "Others",
-            "Vol_Ratio": 17.641462122093397,
-            "Del_Ratio": 22.14914467463251
+            "Vol_Ratio": 14.903221308046298,
+            "Del_Ratio": 11.960058689272905
         },
         {
-            "SYMBOL": "SBIPVTBNK",
+            "SYMBOL": "BIMETAL",
             "Sector": "Others",
-            "Vol_Ratio": 15.264551651809125,
-            "Del_Ratio": 22.131141199226306
+            "Vol_Ratio": 11.661585365853659,
+            "Del_Ratio": 11.609120521172638
         },
         {
-            "SYMBOL": "DODLA",
+            "SYMBOL": "SOLARWORLD",
             "Sector": "Others",
-            "Vol_Ratio": 8.94735979547019,
-            "Del_Ratio": 19.332050333086602
+            "Vol_Ratio": 85.88009688088685,
+            "Del_Ratio": 11.037057737801232
         },
         {
-            "SYMBOL": "NORBTEAEXP",
+            "SYMBOL": "GSEC10YEAR",
             "Sector": "Others",
-            "Vol_Ratio": 38.25595238095238,
-            "Del_Ratio": 18.825396825396826
+            "Vol_Ratio": 10.938080495356036,
+            "Del_Ratio": 10.938080495356036
         },
         {
-            "SYMBOL": "LOWVOL",
+            "SYMBOL": "TPLPLASTEH",
             "Sector": "Others",
-            "Vol_Ratio": 3.0720720720720722,
-            "Del_Ratio": 18.272727272727273
+            "Vol_Ratio": 46.95435946940555,
+            "Del_Ratio": 10.744018531982888
         },
         {
-            "SYMBOL": "SGLRES",
+            "SYMBOL": "NAGREEKEXP",
             "Sector": "Others",
-            "Vol_Ratio": 14.464384730219663,
-            "Del_Ratio": 17.839946118050452
+            "Vol_Ratio": 12.338870431893687,
+            "Del_Ratio": 10.511363636363637
         },
         {
-            "SYMBOL": "APEX",
+            "SYMBOL": "MOMENTUM30",
             "Sector": "Others",
-            "Vol_Ratio": 103.54415698666044,
-            "Del_Ratio": 17.57703808180536
+            "Vol_Ratio": 5.376393263042585,
+            "Del_Ratio": 10.239840147556102
         }
     ]
 }
