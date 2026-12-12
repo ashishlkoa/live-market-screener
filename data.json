@@ -1,140 +1,140 @@
 {
-    "last_updated": "10-12-2026 (End of Day)",
-    "total_breakouts": 179,
+    "last_updated": "11-12-2026 (End of Day)",
+    "total_breakouts": 103,
     "top_sectors": [
         {
-            "Sector": "Textiles",
-            "Sector_Del_Ratio": 2.3068410706579763
+            "Sector": "Consumer Durables",
+            "Sector_Del_Ratio": 2.132153528010351
         },
         {
-            "Sector": "Metals & Mining",
-            "Sector_Del_Ratio": 1.810500483962131
+            "Sector": "Consumer Services",
+            "Sector_Del_Ratio": 1.281514916646029
         },
         {
-            "Sector": "Media Entertainment & Publication",
-            "Sector_Del_Ratio": 1.5680643850856641
+            "Sector": "Others",
+            "Sector_Del_Ratio": 1.200961799471717
         }
     ],
     "stocks": [
         {
-            "SYMBOL": "SHRIKRISH",
+            "SYMBOL": "IVZBANKNF",
             "Sector": "Others",
-            "Vol_Ratio": 328.1636363636364,
-            "Del_Ratio": 161.61607142857142
+            "Vol_Ratio": 32.51851851851852,
+            "Del_Ratio": 36.717703349282296
         },
         {
-            "SYMBOL": "INSPIRISYS",
+            "SYMBOL": "CHEMBONDCH",
             "Sector": "Others",
-            "Vol_Ratio": 117.68085106382979,
-            "Del_Ratio": 60.78139850644942
+            "Vol_Ratio": 24.62062062062062,
+            "Del_Ratio": 29.356294536817103
         },
         {
-            "SYMBOL": "SBIDEFETF",
+            "SYMBOL": "AHLEAST",
             "Sector": "Others",
-            "Vol_Ratio": 35.664333590367164,
-            "Del_Ratio": 58.94541288973005
+            "Vol_Ratio": 31.770283245319252,
+            "Del_Ratio": 27.629171817058097
         },
         {
-            "SYMBOL": "NKIND",
+            "SYMBOL": "PODDARMENT",
             "Sector": "Others",
-            "Vol_Ratio": 34.47876447876448,
-            "Del_Ratio": 54.292929292929294
+            "Vol_Ratio": 17.951183431952664,
+            "Del_Ratio": 25.120267260579066
         },
         {
-            "SYMBOL": "BEARDSELL",
-            "Sector": "Others",
-            "Vol_Ratio": 41.9193056532958,
-            "Del_Ratio": 47.94959812458138
+            "SYMBOL": "CARBORUNIV",
+            "Sector": "Capital Goods",
+            "Vol_Ratio": 83.27583427175445,
+            "Del_Ratio": 16.227863558035764
         },
         {
-            "SYMBOL": "HSBCGOLD",
+            "SYMBOL": "ELIQUID",
             "Sector": "Others",
-            "Vol_Ratio": 44.19571045576407,
-            "Del_Ratio": 47.329478596064114
+            "Vol_Ratio": 8.757337452604972,
+            "Del_Ratio": 15.60667670682731
         },
         {
-            "SYMBOL": "KOLTEPATIL",
+            "SYMBOL": "AFIL",
             "Sector": "Others",
-            "Vol_Ratio": 134.28705843898112,
-            "Del_Ratio": 28.660167323515175
+            "Vol_Ratio": 15.846078497471707,
+            "Del_Ratio": 13.12750906340212
         },
         {
-            "SYMBOL": "ABANSENT",
+            "SYMBOL": "DGCONTENT",
             "Sector": "Others",
-            "Vol_Ratio": 22.050979646186036,
-            "Del_Ratio": 25.292835820895522
+            "Vol_Ratio": 17.43659281894576,
+            "Del_Ratio": 12.866584564860426
         },
         {
-            "SYMBOL": "GOLDADD",
+            "SYMBOL": "TIRUPATIFL",
             "Sector": "Others",
-            "Vol_Ratio": 8.38025349904605,
-            "Del_Ratio": 20.592204293694305
+            "Vol_Ratio": 8.058473399147953,
+            "Del_Ratio": 9.045234414194883
         },
         {
-            "SYMBOL": "JTEKTINDIA",
+            "SYMBOL": "JUBLCPL",
             "Sector": "Others",
-            "Vol_Ratio": 18.490548695200417,
-            "Del_Ratio": 18.584000467480863
+            "Vol_Ratio": 7.599355531686359,
+            "Del_Ratio": 8.868376068376069
         },
         {
-            "SYMBOL": "ABMKNO",
+            "SYMBOL": "SYMBIOTEC",
             "Sector": "Others",
-            "Vol_Ratio": 44.51857835218094,
-            "Del_Ratio": 18.19854721549637
+            "Vol_Ratio": 19.710414257411543,
+            "Del_Ratio": 8.818945954707544
         },
         {
-            "SYMBOL": "AONELIQUID",
+            "SYMBOL": "PATELENG",
             "Sector": "Others",
-            "Vol_Ratio": 17.41423506953913,
-            "Del_Ratio": 17.80345086271568
+            "Vol_Ratio": 64.3611544806225,
+            "Del_Ratio": 8.515870978581997
         },
         {
-            "SYMBOL": "GLASSWALL",
+            "SYMBOL": "MIDCAP",
             "Sector": "Others",
-            "Vol_Ratio": 102.5810451434944,
-            "Del_Ratio": 17.674770095773574
+            "Vol_Ratio": 6.224532933642709,
+            "Del_Ratio": 7.603371749834978
         },
         {
-            "SYMBOL": "EFCIL",
+            "SYMBOL": "FAZE3Q",
             "Sector": "Others",
-            "Vol_Ratio": 11.69408956625516,
-            "Del_Ratio": 16.88541769649036
+            "Vol_Ratio": 62.99490103991949,
+            "Del_Ratio": 7.23929347826087
         },
         {
-            "SYMBOL": "KPIL",
-            "Sector": "Construction",
-            "Vol_Ratio": 8.431824038284557,
-            "Del_Ratio": 16.725244971634865
+            "SYMBOL": "IFGLEXPOR",
+            "Sector": "Others",
+            "Vol_Ratio": 5.649030215067951,
+            "Del_Ratio": 6.9538789025544
         },
         {
-            "SYMBOL": "EPACKPEB",
-            "Sector": "Others",
-            "Vol_Ratio": 179.64408296434397,
-            "Del_Ratio": 13.62280542830275
+            "SYMBOL": "CRAFTSMAN",
+            "Sector": "Automobile and Auto Components",
+            "Vol_Ratio": 12.97143569913933,
+            "Del_Ratio": 6.7480851063829785
         },
         {
-            "SYMBOL": "BIL",
+            "SYMBOL": "ORICONENT",
             "Sector": "Others",
-            "Vol_Ratio": 10.434724091520861,
-            "Del_Ratio": 13.043968432919955
+            "Vol_Ratio": 9.907428778655223,
+            "Del_Ratio": 6.484870580699768
         },
         {
-            "SYMBOL": "SILVERBND",
+            "SYMBOL": "DCW",
             "Sector": "Others",
-            "Vol_Ratio": 9.401586157173757,
-            "Del_Ratio": 11.989221715268135
+            "Vol_Ratio": 13.579128455706662,
+            "Del_Ratio": 6.189789923514246
         },
         {
-            "SYMBOL": "EBIX",
+            "SYMBOL": "TIPSFILMS",
             "Sector": "Others",
-            "Vol_Ratio": 8.366006465074543,
-            "Del_Ratio": 10.58592277581791
+            "Vol_Ratio": 5.373978424321674,
+            "Del_Ratio": 5.919808237088691
         },
         {
-            "SYMBOL": "LIQUIDSHRI",
+            "SYMBOL": "MANBA",
             "Sector": "Others",
-            "Vol_Ratio": 7.381294964028777,
-            "Del_Ratio": 9.313636363636364
+            "Vol_Ratio": 1.8578177643095108,
+            "Del_Ratio": 5.810791586220913
         }
     ]
 }
