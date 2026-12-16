@@ -1,140 +1,140 @@
 {
-    "last_updated": "15-12-2026 (End of Day)",
-    "total_breakouts": 214,
+    "last_updated": "16-12-2026 (End of Day)",
+    "total_breakouts": 94,
     "top_sectors": [
         {
-            "Sector": "Textiles",
-            "Sector_Del_Ratio": 2.924533032951266
+            "Sector": "Construction Materials",
+            "Sector_Del_Ratio": 1.5823175481216467
         },
         {
-            "Sector": "Diversified",
-            "Sector_Del_Ratio": 2.761771163698463
+            "Sector": "Consumer Durables",
+            "Sector_Del_Ratio": 1.3515547368254979
         },
         {
-            "Sector": "Power",
-            "Sector_Del_Ratio": 1.4256981656830787
+            "Sector": "Financial Services",
+            "Sector_Del_Ratio": 1.1988323246826331
         }
     ],
     "stocks": [
         {
-            "SYMBOL": "GRANDOAK",
+            "SYMBOL": "SURAJLTD",
             "Sector": "Others",
-            "Vol_Ratio": 1453.8446782178219,
-            "Del_Ratio": 306.9933774834437
+            "Vol_Ratio": 171.66666666666666,
+            "Del_Ratio": 171.66666666666666
         },
         {
-            "SYMBOL": "LOWVOL1",
+            "SYMBOL": "NIMBSPROJ",
             "Sector": "Others",
-            "Vol_Ratio": 60.23181290725699,
-            "Del_Ratio": 159.90799452940445
+            "Vol_Ratio": 95.7024154589372,
+            "Del_Ratio": 97.08275862068966
         },
         {
-            "SYMBOL": "MOMENTUM30",
+            "SYMBOL": "ARROWGREEN",
             "Sector": "Others",
-            "Vol_Ratio": 50.929310344827584,
-            "Del_Ratio": 132.68383798662995
+            "Vol_Ratio": 672.5473669737385,
+            "Del_Ratio": 72.9668359725127
         },
         {
-            "SYMBOL": "LCCPROJECT",
+            "SYMBOL": "GSEC10IETF",
             "Sector": "Others",
-            "Vol_Ratio": 79.92949417577839,
-            "Del_Ratio": 96.96756588986887
+            "Vol_Ratio": 612.2,
+            "Del_Ratio": 57.1
         },
         {
-            "SYMBOL": "STARTECK",
+            "SYMBOL": "DBSTOCKBRO",
             "Sector": "Others",
-            "Vol_Ratio": 3.1632335794792072,
-            "Del_Ratio": 79.68571428571428
+            "Vol_Ratio": 50.88502935420744,
+            "Del_Ratio": 55.23394994559304
         },
         {
-            "SYMBOL": "PVTBANKADD",
+            "SYMBOL": "KOLTEPATIL",
             "Sector": "Others",
-            "Vol_Ratio": 33.20223970560244,
-            "Del_Ratio": 58.285655905190026
+            "Vol_Ratio": 34.31380426291709,
+            "Del_Ratio": 24.323908766304744
         },
         {
-            "SYMBOL": "NPBET",
+            "SYMBOL": "CRAVATEX",
             "Sector": "Others",
-            "Vol_Ratio": 20.090425531914892,
-            "Del_Ratio": 31.603448275862068
+            "Vol_Ratio": 12.88,
+            "Del_Ratio": 13.173913043478262
         },
         {
-            "SYMBOL": "AARNAV",
+            "SYMBOL": "INA",
             "Sector": "Others",
-            "Vol_Ratio": 10.063361675216077,
-            "Del_Ratio": 26.393448001124806
+            "Vol_Ratio": 54.687360649530945,
+            "Del_Ratio": 11.012854889589905
         },
         {
-            "SYMBOL": "CENTURYPLY",
+            "SYMBOL": "CHEMCRUX",
             "Sector": "Others",
-            "Vol_Ratio": 13.75942894602666,
-            "Del_Ratio": 24.30300282681743
+            "Vol_Ratio": 52.980335032774946,
+            "Del_Ratio": 10.435224730526745
         },
         {
-            "SYMBOL": "LOYALTEX",
+            "SYMBOL": "SICALLOG",
             "Sector": "Others",
-            "Vol_Ratio": 23.826771653543307,
-            "Del_Ratio": 22.428571428571427
+            "Vol_Ratio": 25.632140615191464,
+            "Del_Ratio": 9.228632175761872
         },
         {
-            "SYMBOL": "UNITEDPOLY",
+            "SYMBOL": "SYSTMTXC",
             "Sector": "Others",
-            "Vol_Ratio": 24.73131559629387,
-            "Del_Ratio": 16.68871946980581
+            "Vol_Ratio": 1.581687858104869,
+            "Del_Ratio": 9.05760785326789
         },
         {
-            "SYMBOL": "CANHLIFE",
-            "Sector": "Financial Services",
-            "Vol_Ratio": 19.73679714863006,
-            "Del_Ratio": 12.501025551090745
+            "SYMBOL": "RAJCC",
+            "Sector": "Others",
+            "Vol_Ratio": 10.992,
+            "Del_Ratio": 9.042857142857143
         },
         {
-            "SYMBOL": "VAIBHAVGBL",
+            "SYMBOL": "VIJSOLX",
             "Sector": "Others",
-            "Vol_Ratio": 166.10632615126195,
-            "Del_Ratio": 12.134109005579218
+            "Vol_Ratio": 3.6491228070175437,
+            "Del_Ratio": 8.135135135135135
         },
         {
-            "SYMBOL": "BANKADD",
+            "SYMBOL": "LANDMARK",
             "Sector": "Others",
-            "Vol_Ratio": 5.110262934690415,
-            "Del_Ratio": 12.09991532599492
+            "Vol_Ratio": 9.995066931288234,
+            "Del_Ratio": 7.646179674064368
         },
         {
-            "SYMBOL": "ELGIRUBCO",
+            "SYMBOL": "GSPLTRANS",
             "Sector": "Others",
-            "Vol_Ratio": 13.997735236304589,
-            "Del_Ratio": 11.978284389489954
+            "Vol_Ratio": 7.755792403941551,
+            "Del_Ratio": 7.487008581291845
         },
         {
-            "SYMBOL": "SBIPVTBNK",
+            "SYMBOL": "AXTEL",
             "Sector": "Others",
-            "Vol_Ratio": 9.784510010537408,
-            "Del_Ratio": 11.781115879828326
+            "Vol_Ratio": 10.630017452006982,
+            "Del_Ratio": 7.450354609929078
         },
         {
-            "SYMBOL": "TIGERLOGS",
+            "SYMBOL": "JAYKAY",
             "Sector": "Others",
-            "Vol_Ratio": 8.900877670270399,
-            "Del_Ratio": 11.617979118740045
+            "Vol_Ratio": 17.883044344876215,
+            "Del_Ratio": 6.910580885285126
         },
         {
-            "SYMBOL": "ASHIKAG",
+            "SYMBOL": "GRMOVER",
             "Sector": "Others",
-            "Vol_Ratio": 13.720469842945757,
-            "Del_Ratio": 10.629469548133596
+            "Vol_Ratio": 28.445841462780002,
+            "Del_Ratio": 6.836087259929003
         },
         {
-            "SYMBOL": "SURYALAXMI",
+            "SYMBOL": "DHRUV",
             "Sector": "Others",
-            "Vol_Ratio": 18.65558912386707,
-            "Del_Ratio": 10.262998266897746
+            "Vol_Ratio": 7.619872136387853,
+            "Del_Ratio": 6.80875152998776
         },
         {
-            "SYMBOL": "SUPERHOUSE",
+            "SYMBOL": "LORDSCHLO",
             "Sector": "Others",
-            "Vol_Ratio": 27.350480028446132,
-            "Del_Ratio": 10.071196432620361
+            "Vol_Ratio": 7.532353245677607,
+            "Del_Ratio": 6.502926421404682
         }
     ]
 }
