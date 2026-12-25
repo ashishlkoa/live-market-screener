@@ -1,140 +1,19 @@
 {
-    "last_updated": "24-12-2026 (End of Day)",
-    "total_breakouts": 198,
+    "last_updated": "25-12-2026 (End of Day)",
+    "total_breakouts": 0,
     "top_sectors": [
         {
-            "Sector": "Diversified",
-            "Sector_Del_Ratio": 2.6300584795321638
+            "Sector": "Automobile and Auto Components",
+            "Sector_Del_Ratio": 1.0
         },
         {
-            "Sector": "Information Technology",
-            "Sector_Del_Ratio": 2.4473257224763154
+            "Sector": "Capital Goods",
+            "Sector_Del_Ratio": 1.0
         },
         {
             "Sector": "Chemicals",
-            "Sector_Del_Ratio": 1.563833921092076
+            "Sector_Del_Ratio": 1.0
         }
     ],
-    "stocks": [
-        {
-            "SYMBOL": "LIQUIDBETA",
-            "Sector": "Others",
-            "Vol_Ratio": 1175.8333333333333,
-            "Del_Ratio": 1175.8333333333333
-        },
-        {
-            "SYMBOL": "STARTECK",
-            "Sector": "Others",
-            "Vol_Ratio": 213.33333333333334,
-            "Del_Ratio": 211.0
-        },
-        {
-            "SYMBOL": "KIOCL",
-            "Sector": "Others",
-            "Vol_Ratio": 762.5730952550331,
-            "Del_Ratio": 75.48340147179069
-        },
-        {
-            "SYMBOL": "EBBETF0430",
-            "Sector": "Others",
-            "Vol_Ratio": 34.732114467408586,
-            "Del_Ratio": 56.485564304461946
-        },
-        {
-            "SYMBOL": "MUKANDLTD",
-            "Sector": "Others",
-            "Vol_Ratio": 521.286293199395,
-            "Del_Ratio": 36.92811509894562
-        },
-        {
-            "SYMBOL": "SINTERCOM",
-            "Sector": "Others",
-            "Vol_Ratio": 24.986340206185567,
-            "Del_Ratio": 26.00121441101066
-        },
-        {
-            "SYMBOL": "NITCO",
-            "Sector": "Others",
-            "Vol_Ratio": 20.28588925417392,
-            "Del_Ratio": 18.97998428672977
-        },
-        {
-            "SYMBOL": "STCINDIA",
-            "Sector": "Others",
-            "Vol_Ratio": 37.32620032368279,
-            "Del_Ratio": 18.326657458563535
-        },
-        {
-            "SYMBOL": "PALASHSECU",
-            "Sector": "Others",
-            "Vol_Ratio": 17.3125,
-            "Del_Ratio": 15.254237288135593
-        },
-        {
-            "SYMBOL": "INDTONER",
-            "Sector": "Others",
-            "Vol_Ratio": 26.77827393731215,
-            "Del_Ratio": 15.071450858034321
-        },
-        {
-            "SYMBOL": "BONDADA",
-            "Sector": "Others",
-            "Vol_Ratio": 107.2206071045647,
-            "Del_Ratio": 13.864812488785214
-        },
-        {
-            "SYMBOL": "WELENT",
-            "Sector": "Others",
-            "Vol_Ratio": 8.445070863675515,
-            "Del_Ratio": 13.641894316026857
-        },
-        {
-            "SYMBOL": "MMTC",
-            "Sector": "Services",
-            "Vol_Ratio": 199.4691689968002,
-            "Del_Ratio": 12.63044235924933
-        },
-        {
-            "SYMBOL": "ELIQUID",
-            "Sector": "Others",
-            "Vol_Ratio": 11.351696782723668,
-            "Del_Ratio": 11.925428439092173
-        },
-        {
-            "SYMBOL": "TPLPLASTEH",
-            "Sector": "Others",
-            "Vol_Ratio": 69.13786115886423,
-            "Del_Ratio": 11.73859004343468
-        },
-        {
-            "SYMBOL": "TNPL",
-            "Sector": "Others",
-            "Vol_Ratio": 14.969815055359684,
-            "Del_Ratio": 11.637158728282708
-        },
-        {
-            "SYMBOL": "VALUE",
-            "Sector": "Others",
-            "Vol_Ratio": 10.846552411319252,
-            "Del_Ratio": 11.017026106696935
-        },
-        {
-            "SYMBOL": "SHAHINVEST",
-            "Sector": "Others",
-            "Vol_Ratio": 10.04477189005384,
-            "Del_Ratio": 10.711402946828956
-        },
-        {
-            "SYMBOL": "TOTAL",
-            "Sector": "Others",
-            "Vol_Ratio": 12.204399141630901,
-            "Del_Ratio": 10.204116222760291
-        },
-        {
-            "SYMBOL": "AMBICAAGAR",
-            "Sector": "Others",
-            "Vol_Ratio": 3.867283950617284,
-            "Del_Ratio": 9.638461538461538
-        }
-    ]
+    "stocks": []
 }
